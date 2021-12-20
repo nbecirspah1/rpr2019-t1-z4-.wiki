@@ -8,3 +8,5 @@
 6. Ukoliko je odgovor na prethodno pitanje potvrdan, koje podatke je potrebno navesti prilikom evidencije?
 7. Da li je potrebno da aplikacija sadrži opciju "Najaktulenije knjige", koja bi imala svrhu da uposlenicima pruži brz i lak uvid u najprodavanije 
    knjige (kako bi potencijalnim kupcima mogli dati određene prijedloge prilikom kupovine)?
+8. 1. Da li je potrebno da pravo pristupa treba biti ograničeno u zavisnosti od radnog mjesta?
+   2. Navesti za opis radnog mjesta određeno pravo pristupa informacijama.
